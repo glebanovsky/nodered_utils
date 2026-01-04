@@ -4,7 +4,7 @@ fn main() {
         let mut res = winres::WindowsResource::new();
         res.set_icon("assets/icon.ico");
         res.set("ProductName", env!("CARGO_PKG_NAME"));
-        res.set("FileDescription", env!("CARGO_PKG_DESCRIPTION"));
+        res.set("FileDescription", env!("CARGO_PKG_NAME"));
         res.set("LegalCopyright", "© 2026 Илья Степанов");
         res.set("FileVersion", env!("CARGO_PKG_VERSION"));
         res.set("ProductVersion", env!("CARGO_PKG_VERSION"));

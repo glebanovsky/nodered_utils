@@ -1,6 +1,6 @@
 [package]
 name = "nodered_utils"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 authors = ["Степанов Илья"]
 license = "ISC"
@@ -8,11 +8,11 @@ description = "Небольшая программа для автоматиза
 readme = "README.md"
 
 [profile.release]
-opt-level = "s"      # оптимизация по размеру
-lto = true           # убирает "мёртвый" код
-codegen-units = 1    # уменьшает размер (замедляет сборку)
-strip = true         # удаляет отладочные символы (работает на **nightly**)
-panic = "abort"      # вместо unwinding — меньше кода, быстрее
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
 
 [build-dependencies]
 winapi = "0.3"
