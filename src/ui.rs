@@ -6,8 +6,8 @@ use crate::bl;
 use crate::message::{Message, DialogResult, FileTypes};
 
 //window settings
-const WINDOW_SIZE: egui::Vec2 = egui::Vec2::new(300.0, 260.0);
-const MIN_WINDOW_SIZE: egui::Vec2 = egui::Vec2::new(300.0, 260.0);
+const WINDOW_SIZE: egui::Vec2 = egui::Vec2::new(300.0, 240.0);
+const MIN_WINDOW_SIZE: egui::Vec2 = egui::Vec2::new(300.0, 240.0);
 const WINDOW_RESIZE: bool =  false;
 
 //button settings
@@ -89,7 +89,6 @@ impl eframe::App for App {
                     };
                     
                 }
-                ui.label(format!("© {}", env!("CARGO_PKG_AUTHORS")))
             })
         });
     }

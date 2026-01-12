@@ -36,13 +36,3 @@ bl.rs - бизнес-логика. работает с файлами напря
 ui.rs - отрисовка ui через egui и вызов функций из bl.rs
 message.rs + dialog.rs - абстракция над базовыми диалогами rfd.
 main.rs - точка входа. чтение конфига. запускприложения
-
----
-
-## Инструкция по сборке
-```bash
-git clone https://github.com/glebanovsky/nodered_utils.git
-cd nodered_utils
-cargo build --release
-```
-после сборки запустите target/release/nodered_utils.exe
